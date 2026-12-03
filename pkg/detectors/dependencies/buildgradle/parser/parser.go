@@ -20,8 +20,8 @@ var (
 )
 
 func init() {
-	pattern = regexp.MustCompile(`(?:implementation|api|compile)\(?\s+(?:'|")(?P<dependency>.*):(?P<name>.*):(?P<version>.*)(?:'|")`)
-	patternInlineParams = regexp.MustCompile(`(?:implementation|api|compile)\(?\s+(.*group:.*)`)
+	pattern = regexp.MustCompile(`(?:implementation|api|compile)(?:\s*\(\s*|\s+)(?:'|")(?P<dependency>.*):(?P<name>.*):(?P<version>.*)(?:'|")`)
+	patternInlineParams = regexp.MustCompile(`(?:implementation|api|compile)(?:\s*\(\s*|\s+)(.*group:.*)`)
 	groupRegexp = regexp.MustCompile(`group:[^'"]*(?:'|")([^'"]+)(?:'|")`)
 	nameRegexp = regexp.MustCompile(`name:[^'"]*(?:'|")([^'"]+)(?:'|")`)
 	versionRegexp = regexp.MustCompile(`version:[^'"]*(?:'|")([^'"]+)(?:'|")`)

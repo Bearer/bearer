@@ -1,4 +1,4 @@
-([]*detections.Detection) (len=2) {
+([]*detections.Detection) (len=6) {
   (*detections.Detection)({
     Type: (detections.DetectionType) (len=10) "dependency",
     DetectorType: (detectors.Type) (len=12) "gradleparser",
@@ -43,6 +43,98 @@
       Group: (string) (len=25) "androidx.constraintlayout",
       Name: (string) (len=16) "constraintlayout",
       Version: (string) (len=5) "1.1.3"
+    }
+  }),
+  (*detections.Detection)({
+    Type: (detections.DetectionType) (len=10) "dependency",
+    DetectorType: (detectors.Type) (len=12) "gradleparser",
+    DetectorLanguage: (detectors.Language) (len=4) "java",
+    CommitSHA: (string) "",
+    Source: (source.Source) {
+      Filename: (string) (len=12) "build.gradle",
+      FullFilename: (string) "",
+      Language: (string) (len=6) "Gradle",
+      LanguageType: (string) (len=4) "data",
+      StartLineNumber: (*int)(32),
+      StartColumnNumber: (*int)(0),
+      EndLineNumber: (*int)(32),
+      EndColumnNumber: (*int)(<nil>),
+      Text: (*string)(<nil>)
+    },
+    Value: (dependencies.Dependency) {
+      PackageManager: (string) (len=5) "maven",
+      Group: (string) (len=25) "androidx.constraintlayout",
+      Name: (string) (len=16) "constraintlayout",
+      Version: (string) (len=5) "1.1.3"
+    }
+  }),
+  (*detections.Detection)({
+    Type: (detections.DetectionType) (len=10) "dependency",
+    DetectorType: (detectors.Type) (len=12) "gradleparser",
+    DetectorLanguage: (detectors.Language) (len=4) "java",
+    CommitSHA: (string) "",
+    Source: (source.Source) {
+      Filename: (string) (len=12) "build.gradle",
+      FullFilename: (string) "",
+      Language: (string) (len=6) "Gradle",
+      LanguageType: (string) (len=4) "data",
+      StartLineNumber: (*int)(36),
+      StartColumnNumber: (*int)(0),
+      EndLineNumber: (*int)(36),
+      EndColumnNumber: (*int)(<nil>),
+      Text: (*string)(<nil>)
+    },
+    Value: (dependencies.Dependency) {
+      PackageManager: (string) (len=5) "maven",
+      Group: (string) (len=9) "io.sentry",
+      Name: (string) (len=6) "sentry",
+      Version: (string) (len=6) "7.14.0"
+    }
+  }),
+  (*detections.Detection)({
+    Type: (detections.DetectionType) (len=10) "dependency",
+    DetectorType: (detectors.Type) (len=12) "gradleparser",
+    DetectorLanguage: (detectors.Language) (len=4) "java",
+    CommitSHA: (string) "",
+    Source: (source.Source) {
+      Filename: (string) (len=12) "build.gradle",
+      FullFilename: (string) "",
+      Language: (string) (len=6) "Gradle",
+      LanguageType: (string) (len=4) "data",
+      StartLineNumber: (*int)(37),
+      StartColumnNumber: (*int)(0),
+      EndLineNumber: (*int)(37),
+      EndColumnNumber: (*int)(<nil>),
+      Text: (*string)(<nil>)
+    },
+    Value: (dependencies.Dependency) {
+      PackageManager: (string) (len=5) "maven",
+      Group: (string) (len=24) "org.apache.logging.log4j",
+      Name: (string) (len=10) "log4j-core",
+      Version: (string) (len=6) "2.14.1"
+    }
+  }),
+  (*detections.Detection)({
+    Type: (detections.DetectionType) (len=10) "dependency",
+    DetectorType: (detectors.Type) (len=12) "gradleparser",
+    DetectorLanguage: (detectors.Language) (len=4) "java",
+    CommitSHA: (string) "",
+    Source: (source.Source) {
+      Filename: (string) (len=12) "build.gradle",
+      FullFilename: (string) "",
+      Language: (string) (len=6) "Gradle",
+      LanguageType: (string) (len=4) "data",
+      StartLineNumber: (*int)(38),
+      StartColumnNumber: (*int)(0),
+      EndLineNumber: (*int)(38),
+      EndColumnNumber: (*int)(<nil>),
+      Text: (*string)(<nil>)
+    },
+    Value: (dependencies.Dependency) {
+      PackageManager: (string) (len=5) "maven",
+      Group: (string) (len=16) "com.google.guava",
+      Name: (string) (len=5) "guava",
+      Version: (string) (len=8) "31.1-jre"
     }
   })
 }
