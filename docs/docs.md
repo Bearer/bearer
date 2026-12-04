@@ -6,6 +6,10 @@ permalink: "/"
 
 # Bearer CLI
 
+{% callout "info", "html", "NEW" %}
+<strong>Post-quantum readiness rules.</strong> Find the cryptography in your code that a quantum computer will break, and see what to replace it with. <a href="/guides/post-quantum/">Read the guide</a>.
+{% endcallout %}
+
 Welcome to the Bearer CLI documentation. Bearer CLI is a static application security testing (SAST) tool that scans your source code and analyzes your data flows to discover, filter and prioritize security and privacy risks.
 
 This includes:
@@ -46,6 +50,7 @@ Guides help you make the most of Bearer CLI so you can get up and running quickl
 - [Create custom rule](/guides/custom-rule/)
 - [Run a privacy report](/guides/privacy/)
 - [Run a data flow report](/guides/dataflow/)
+- [Check post-quantum readiness](/guides/post-quantum/)
 - [Enable Completion Script](/guides/shell-completion)
 
 ## Explanations
