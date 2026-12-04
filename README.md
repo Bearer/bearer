@@ -1,3 +1,6 @@
+> [!TIP]
+> **New: [post-quantum readiness rules](https://github.com/Bearer/pqc-rules) for Bearer CLI.** Find the RSA, Diffie-Hellman and elliptic-curve cryptography a quantum computer will break, and see the NIST replacement (ML-KEM, ML-DSA) for each finding. 66 free rules for Go, Java, JavaScript, TypeScript, PHP, Python and Ruby. [Get started →](https://github.com/Bearer/pqc-rules#quick-start)
+
 <div align="center">
   <a href="https://cycode.com/cygives/" alt="Bearer is part of Cygives, the community hub for free & open developer security tools."/>
     <picture>

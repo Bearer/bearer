@@ -41,6 +41,10 @@ module.exports = [
         url: "/guides/dataflow/",
       },
       {
+        name: "Check post-quantum readiness",
+        url: "/guides/post-quantum/",
+      },
+      {
         name: "Shell completions",
         url: "/guides/shell-completion/",
       },
