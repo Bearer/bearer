@@ -33,4 +33,7 @@ dependencies {
     testImplementation 'junit:junit:4.12'
     androidTestImplementation 'androidx.test:runner:1.2.0'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+    implementation("io.sentry:sentry:7.14.0")
+    api('org.apache.logging.log4j:log4j-core:2.14.1')
+    compile( 'com.google.guava:guava:31.1-jre' )
 }
